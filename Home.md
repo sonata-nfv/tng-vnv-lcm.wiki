@@ -1,5 +1,8 @@
-For information on how the LCM is installed please see this [readme](https://github.com/sonata-nfv/tng-vnv-lcm/blob/master/README.md)
+<p align="center"><img src="https://github.com/sonata-nfv/tng-api-gtw/wiki/images/sonata-5gtango-logo-500px.png" /></p>
 
-The basic development flow for this initial release is outlined below
+Welcome to the tng-vnv-lcm wiki
 
-![lcm flow](https://raw.githubusercontent.com/wiki/sonata-nfv/tng-vnv-lcm/images/lcm-flow.png)
+The documentation of the tng-vnv-lcm is covered below. 
+
+* [https://github.com/sonata-nfv/tng-vnv-lcm/wiki/Component-View](Component View)
+* [https://github.com/sonata-nfv/tng-vnv-lcm/wiki/Test-Descriptor-&-Test-Package-Structure](Test Descriptor)
