@@ -17,3 +17,6 @@ There are two core components in this initial version of the LCM.
 
 The initial release uses the existing Catalogues and Repositories that reside in the target SP (Sonata SP in this case) . Since this creates a dependency on the underlying SP we will consider how best to implement the separation of the V&V catalogs in a future release in order to be able to implement distributed features where the catalogs or repositories cannot be shared.
 
+The basic workflow for this initial release is outlined below
+
+![lcm flow](https://raw.githubusercontent.com/wiki/sonata-nfv/tng-vnv-lcm/images/lcm-flow.png)
